@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+ai_env/
+subway_dqn.pt
+test_capture.png
